@@ -2,13 +2,11 @@
 
 <a href="https://asmitbm.me/"><img src="/src/banner.png"></a>
 
-* 🧑‍🎨 Product designer at [Tuist](https://tuist.dev). 
+* Product designer at [Tuist](https://tuist.dev). 
 
-* 🧑‍💻 Open-source enthusiast. 
+* Open-source enthusiast. 
 
-* 💡 Always open to collaborating on projects and innovative ideas. 
-
-* 💻 Learning [Next.js](https://nextjs.org/).
+* Always open to collaborating on projects and innovative ideas. 
 
 Find out more about me & feel free to connect with me here:
 
