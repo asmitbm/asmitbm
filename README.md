@@ -35,13 +35,3 @@ Find out more about me & feel free to connect with me here:
 		<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 	</a>
 </p>
-
----
-
-<!--![Asmit's GitHub activity graph](https://activity-graph.herokuapp.com/graph?username=asmitbm&hide_border=true&theme=redical)-->
-
----
-
-<p align="center">
-   <img src="https://github.com/asmitbm/asmitbm/blob/output/github-contribution-grid-snake.svg" alt="snake">
-</p>
